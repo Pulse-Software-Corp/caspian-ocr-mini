@@ -1,0 +1,785 @@
+{
+  "schema_version": 3,
+  "model": "Caspian OCR Mini",
+  "version": "1.0.0",
+  "sdk_version": "1.0.1",
+  "date": "2026-12-16",
+  "protocol": {
+    "model": "1.0.0",
+    "sdk": "1.0.1",
+    "weight_revision": "1c12a8ad37868b7071f6a005cd2f5e58889ba266",
+    "cpu": "ONNX Runtime 1.22.1",
+    "cuda": "ONNX Runtime GPU 1.19.2, CUDA 12.8",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0.86",
+    "precision": "balanced CPU and FP32 CUDA",
+    "page_inputs": 1561,
+    "units": 1559,
+    "partitions": {
+      "dev": 290,
+      "reserved": 1269
+    },
+    "seed": 261214,
+    "resamples": 10000,
+    "rates_usd_s": {
+      "cpu_core": 1.31e-05,
+      "gib": 2.22e-06,
+      "L4": 0.000206,
+      "H100": 0.001192
+    },
+    "dataset_revisions": {
+      "funsd": {
+        "nielsr/funsd": "7e7eeeedd84ce86540eb83cbbf7c75a3fcc7c7a5"
+      },
+      "invoice": {
+        "mychen76/invoices-and-receipts_ocr_v1": "83835c87346de32ac9223bdce5264e69ef3366ad"
+      },
+      "omni": {
+        "opendatalab/OmniDocBench": "aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec"
+      }
+    },
+    "score_devices": {
+      "caspian_ocr_mini": "CPU",
+      "ocria": "CPU",
+      "indra": "CPU",
+      "ppsmall": "CPU",
+      "doctr": "H100",
+      "pptiny": "CPU",
+      "tess": "CPU"
+    },
+    "timing_basis": "Installed wheels of the same inference implementation and identical weights, measured before final release naming.",
+    "split_file": "development_indices.json"
+  },
+  "storage": {
+    "balanced": {
+      "initial_bytes": 12390286,
+      "all_bytes": 40729819
+    },
+    "fp32": {
+      "initial_bytes": 20108947,
+      "all_bytes": 79193848
+    },
+    "int8": {
+      "initial_bytes": 10575513,
+      "all_bytes": 38915046
+    },
+    "download_all_files_bytes": 116907840
+  },
+  "competitor_baselines": {
+    "ocria": {
+      "label": "OCRia-nano",
+      "scores": {
+        "private": 80.45393945306148,
+        "cord": 83.23429541595925,
+        "gnhk": 24.228618761648374,
+        "funsd": 72.53933616630297,
+        "parsebench": 92.65670766557635,
+        "invoice": 90.61446080447479,
+        "omni": 45.53340960546918
+      },
+      "mean7": 69.89439541035605,
+      "mean6": 68.13447140323849,
+      "model_bytes": 60217821,
+      "word_localization": {
+        "private": {
+          "pages": 406,
+          "gold": 215271,
+          "predicted": 207584,
+          "exact": 173194,
+          "localized": 184961,
+          "exact50": 146395,
+          "exact75": 55393,
+          "bag": 191989,
+          "source": "business-documents-v1",
+          "score": 80.45393945306148,
+          "precision": 83.433,
+          "f1": 81.916,
+          "r50": 68.005,
+          "r75": 25.732
+        },
+        "cord": {
+          "pages": 100,
+          "gold": 2356,
+          "predicted": 2484,
+          "exact": 1961,
+          "localized": 2183,
+          "exact50": 1659,
+          "exact75": 767,
+          "bag": 2014,
+          "source": "d42cbcc893e321ee1178558b89a02e1aeeebbc85f93005a12f98b2f7d61fec06",
+          "score": 83.23429541595925,
+          "precision": 78.945,
+          "f1": 81.033,
+          "r50": 70.416,
+          "r75": 32.555
+        },
+        "gnhk": {
+          "pages": 172,
+          "gold": 9658,
+          "predicted": 7301,
+          "exact": 2340,
+          "localized": 4559,
+          "exact50": 312,
+          "exact75": 18,
+          "bag": 3885,
+          "source": "f003164431a780ff465013922db2483ec727024a16e19be91a85f2a383d78c65",
+          "score": 24.228618761648374,
+          "precision": 32.05,
+          "f1": 27.596,
+          "r50": 3.23,
+          "r75": 0.186
+        },
+        "funsd": {
+          "pages": 50,
+          "gold": 8707,
+          "predicted": 8411,
+          "exact": 6316,
+          "localized": 7427,
+          "exact50": 4524,
+          "exact75": 1203,
+          "bag": 6908,
+          "source": "95db2d6754764e3448e53ffe8d9189725fc64fa8caefde53f422d6dee9fc534b",
+          "score": 72.53933616630297,
+          "precision": 75.092,
+          "f1": 73.794,
+          "r50": 51.958,
+          "r75": 13.816
+        }
+      },
+      "text": {
+        "parsebench": {
+          "pages": 508,
+          "documents": 506,
+          "source": "9a03f93865ce25fd35655f61bd348f45cdb7a132d652352576251463c9d29617",
+          "score": 92.65670766557635
+        },
+        "invoice": {
+          "pages": 125,
+          "reference_tokens": 12157,
+          "predicted_tokens": 12970,
+          "hits": 11016,
+          "source": "2704bf7b0d59b9c420c8ef79a06387aeedcb6071567e2917f7ea9bce070da07e",
+          "score": 90.61446080447479
+        },
+        "omni": {
+          "pages": 200,
+          "source": "fe35987bce5be05e095ec57537d2abc6c816f33e4e27e5d00e854e47eadef1c6",
+          "score": 45.53340960546918
+        }
+      }
+    },
+    "indra": {
+      "label": "Indra 1.2",
+      "scores": {
+        "private": 77.05357433188864,
+        "cord": 74.27843803056027,
+        "gnhk": 35.84593083454131,
+        "funsd": 61.284024348225564,
+        "parsebench": 92.68924609803474,
+        "invoice": 87.04450111047133,
+        "omni": 60.7946143015647
+      },
+      "mean7": 69.85576129361236,
+      "mean6": 68.65612578723298,
+      "model_bytes": 89059535,
+      "word_localization": {
+        "private": {
+          "pages": 406,
+          "gold": 215271,
+          "predicted": 203928,
+          "exact": 165874,
+          "localized": 179037,
+          "exact50": 131694,
+          "exact75": 34040,
+          "bag": 189148,
+          "source": "business-documents-v1",
+          "score": 77.05357433188864,
+          "precision": 81.339,
+          "f1": 79.139,
+          "r50": 61.176,
+          "r75": 15.813
+        },
+        "cord": {
+          "pages": 100,
+          "gold": 2356,
+          "predicted": 2549,
+          "exact": 1750,
+          "localized": 2165,
+          "exact50": 1688,
+          "exact75": 1035,
+          "bag": 1761,
+          "source": "d42cbcc893e321ee1178558b89a02e1aeeebbc85f93005a12f98b2f7d61fec06",
+          "score": 74.27843803056027,
+          "precision": 68.654,
+          "f1": 71.356,
+          "r50": 71.647,
+          "r75": 43.93
+        },
+        "gnhk": {
+          "pages": 172,
+          "gold": 9658,
+          "predicted": 9208,
+          "exact": 3462,
+          "localized": 6305,
+          "exact50": 2227,
+          "exact75": 360,
+          "bag": 4874,
+          "source": "f003164431a780ff465013922db2483ec727024a16e19be91a85f2a383d78c65",
+          "score": 35.84593083454131,
+          "precision": 37.598,
+          "f1": 36.701,
+          "r50": 23.059,
+          "r75": 3.727
+        },
+        "funsd": {
+          "pages": 50,
+          "gold": 8707,
+          "predicted": 8480,
+          "exact": 5336,
+          "localized": 7086,
+          "exact50": 3953,
+          "exact75": 598,
+          "bag": 6536,
+          "source": "95db2d6754764e3448e53ffe8d9189725fc64fa8caefde53f422d6dee9fc534b",
+          "score": 61.284024348225564,
+          "precision": 62.925,
+          "f1": 62.093,
+          "r50": 45.4,
+          "r75": 6.868
+        }
+      },
+      "text": {
+        "parsebench": {
+          "pages": 508,
+          "documents": 506,
+          "source": "9a03f93865ce25fd35655f61bd348f45cdb7a132d652352576251463c9d29617",
+          "score": 92.68924609803474
+        },
+        "invoice": {
+          "pages": 125,
+          "reference_tokens": 12157,
+          "predicted_tokens": 12941,
+          "hits": 10582,
+          "source": "2704bf7b0d59b9c420c8ef79a06387aeedcb6071567e2917f7ea9bce070da07e",
+          "score": 87.04450111047133
+        },
+        "omni": {
+          "pages": 200,
+          "source": "fe35987bce5be05e095ec57537d2abc6c816f33e4e27e5d00e854e47eadef1c6",
+          "score": 60.7946143015647
+        }
+      }
+    },
+    "ppsmall": {
+      "label": "PP Small",
+      "scores": {
+        "private": 84.81309605102406,
+        "cord": 82.64006791171478,
+        "gnhk": 39.531994201698076,
+        "funsd": 73.52704720339956,
+        "parsebench": 86.83291354966231,
+        "invoice": 91.22316360944312,
+        "omni": 23.522696436560803
+      },
+      "mean7": 68.87013985192895,
+      "mean6": 66.21298048541311,
+      "model_bytes": 31190469,
+      "word_localization": {
+        "private": {
+          "pages": 406,
+          "gold": 215271,
+          "predicted": 198422,
+          "exact": 182578,
+          "localized": 190608,
+          "exact50": 167859,
+          "exact75": 37547,
+          "bag": 184903,
+          "source": "business-documents-v1",
+          "score": 84.81309605102406,
+          "precision": 92.015,
+          "f1": 88.267,
+          "r50": 77.976,
+          "r75": 17.442
+        },
+        "cord": {
+          "pages": 100,
+          "gold": 2356,
+          "predicted": 2357,
+          "exact": 1947,
+          "localized": 2187,
+          "exact50": 1914,
+          "exact75": 1400,
+          "bag": 1949,
+          "source": "d42cbcc893e321ee1178558b89a02e1aeeebbc85f93005a12f98b2f7d61fec06",
+          "score": 82.64006791171478,
+          "precision": 82.605,
+          "f1": 82.623,
+          "r50": 81.239,
+          "r75": 59.423
+        },
+        "gnhk": {
+          "pages": 172,
+          "gold": 9658,
+          "predicted": 6769,
+          "exact": 3818,
+          "localized": 6336,
+          "exact50": 2993,
+          "exact75": 1314,
+          "bag": 3947,
+          "source": "f003164431a780ff465013922db2483ec727024a16e19be91a85f2a383d78c65",
+          "score": 39.531994201698076,
+          "precision": 56.404,
+          "f1": 46.484,
+          "r50": 30.99,
+          "r75": 13.605
+        },
+        "funsd": {
+          "pages": 50,
+          "gold": 8707,
+          "predicted": 8013,
+          "exact": 6402,
+          "localized": 7707,
+          "exact50": 5994,
+          "exact75": 2086,
+          "bag": 6445,
+          "source": "95db2d6754764e3448e53ffe8d9189725fc64fa8caefde53f422d6dee9fc534b",
+          "score": 73.52704720339956,
+          "precision": 79.895,
+          "f1": 76.579,
+          "r50": 68.841,
+          "r75": 23.958
+        }
+      },
+      "text": {
+        "parsebench": {
+          "pages": 508,
+          "documents": 506,
+          "source": "9a03f93865ce25fd35655f61bd348f45cdb7a132d652352576251463c9d29617",
+          "score": 86.83291354966231
+        },
+        "invoice": {
+          "pages": 125,
+          "reference_tokens": 12157,
+          "predicted_tokens": 13105,
+          "hits": 11090,
+          "source": "2704bf7b0d59b9c420c8ef79a06387aeedcb6071567e2917f7ea9bce070da07e",
+          "score": 91.22316360944312
+        },
+        "omni": {
+          "pages": 200,
+          "source": "fe35987bce5be05e095ec57537d2abc6c816f33e4e27e5d00e854e47eadef1c6",
+          "score": 23.522696436560803
+        }
+      }
+    },
+    "doctr": {
+      "label": "docTR",
+      "scores": {
+        "private": 81.31099869466858,
+        "cord": 87.39388794567063,
+        "gnhk": 27.5626423690205,
+        "funsd": 73.18249684162168,
+        "parsebench": 82.02329405719871,
+        "invoice": 91.25606646376573,
+        "omni": 27.629531883801086
+      },
+      "mean7": 67.19413117939241,
+      "mean6": 64.8413199268464,
+      "model_bytes": 197479261,
+      "word_localization": {
+        "private": {
+          "pages": 406,
+          "gold": 215271,
+          "predicted": 204322,
+          "exact": 175039,
+          "localized": 192917,
+          "exact50": 165294,
+          "exact75": 65444,
+          "bag": 177455,
+          "source": "business-documents-v1",
+          "score": 81.31099869466858,
+          "precision": 85.668,
+          "f1": 83.433,
+          "r50": 76.784,
+          "r75": 30.401
+        },
+        "cord": {
+          "pages": 100,
+          "gold": 2356,
+          "predicted": 2589,
+          "exact": 2059,
+          "localized": 2261,
+          "exact50": 2046,
+          "exact75": 1706,
+          "bag": 2062,
+          "source": "d42cbcc893e321ee1178558b89a02e1aeeebbc85f93005a12f98b2f7d61fec06",
+          "score": 87.39388794567063,
+          "precision": 79.529,
+          "f1": 83.276,
+          "r50": 86.842,
+          "r75": 72.411
+        },
+        "gnhk": {
+          "pages": 172,
+          "gold": 9658,
+          "predicted": 7400,
+          "exact": 2662,
+          "localized": 6254,
+          "exact50": 2005,
+          "exact75": 369,
+          "bag": 2788,
+          "source": "f003164431a780ff465013922db2483ec727024a16e19be91a85f2a383d78c65",
+          "score": 27.5626423690205,
+          "precision": 35.973,
+          "f1": 31.211,
+          "r50": 20.76,
+          "r75": 3.821
+        },
+        "funsd": {
+          "pages": 50,
+          "gold": 8707,
+          "predicted": 8342,
+          "exact": 6372,
+          "localized": 7899,
+          "exact50": 6082,
+          "exact75": 2874,
+          "bag": 6421,
+          "source": "95db2d6754764e3448e53ffe8d9189725fc64fa8caefde53f422d6dee9fc534b",
+          "score": 73.18249684162168,
+          "precision": 76.385,
+          "f1": 74.749,
+          "r50": 69.852,
+          "r75": 33.008
+        }
+      },
+      "text": {
+        "parsebench": {
+          "pages": 508,
+          "documents": 506,
+          "source": "9a03f93865ce25fd35655f61bd348f45cdb7a132d652352576251463c9d29617",
+          "score": 82.02329405719871
+        },
+        "invoice": {
+          "pages": 125,
+          "reference_tokens": 12157,
+          "predicted_tokens": 13158,
+          "hits": 11094,
+          "source": "2704bf7b0d59b9c420c8ef79a06387aeedcb6071567e2917f7ea9bce070da07e",
+          "score": 91.25606646376573
+        },
+        "omni": {
+          "pages": 200,
+          "source": "fe35987bce5be05e095ec57537d2abc6c816f33e4e27e5d00e854e47eadef1c6",
+          "score": 27.629531883801086
+        }
+      }
+    },
+    "pptiny": {
+      "label": "PP Tiny",
+      "scores": {
+        "private": 82.7050554881986,
+        "cord": 76.5704584040747,
+        "gnhk": 25.740318906605925,
+        "funsd": 67.56632594464224,
+        "parsebench": 84.44761201204523,
+        "invoice": 87.68610676976228,
+        "omni": 23.664153855126084
+      },
+      "mean7": 64.05429019720786,
+      "mean6": 60.94582931537607,
+      "model_bytes": 6298800,
+      "word_localization": {
+        "private": {
+          "pages": 406,
+          "gold": 215271,
+          "predicted": 198790,
+          "exact": 178040,
+          "localized": 190995,
+          "exact50": 165451,
+          "exact75": 37590,
+          "bag": 179900,
+          "source": "business-documents-v1",
+          "score": 82.7050554881986,
+          "precision": 89.562,
+          "f1": 85.997,
+          "r50": 76.857,
+          "r75": 17.462
+        },
+        "cord": {
+          "pages": 100,
+          "gold": 2356,
+          "predicted": 2427,
+          "exact": 1804,
+          "localized": 2155,
+          "exact50": 1765,
+          "exact75": 1288,
+          "bag": 1811,
+          "source": "d42cbcc893e321ee1178558b89a02e1aeeebbc85f93005a12f98b2f7d61fec06",
+          "score": 76.5704584040747,
+          "precision": 74.33,
+          "f1": 75.434,
+          "r50": 74.915,
+          "r75": 54.669
+        },
+        "gnhk": {
+          "pages": 172,
+          "gold": 9658,
+          "predicted": 6233,
+          "exact": 2486,
+          "localized": 5758,
+          "exact50": 2001,
+          "exact75": 979,
+          "bag": 2563,
+          "source": "f003164431a780ff465013922db2483ec727024a16e19be91a85f2a383d78c65",
+          "score": 25.740318906605925,
+          "precision": 39.884,
+          "f1": 31.288,
+          "r50": 20.719,
+          "r75": 10.137
+        },
+        "funsd": {
+          "pages": 50,
+          "gold": 8707,
+          "predicted": 8167,
+          "exact": 5883,
+          "localized": 7794,
+          "exact50": 5531,
+          "exact75": 1939,
+          "bag": 5941,
+          "source": "95db2d6754764e3448e53ffe8d9189725fc64fa8caefde53f422d6dee9fc534b",
+          "score": 67.56632594464224,
+          "precision": 72.034,
+          "f1": 69.729,
+          "r50": 63.524,
+          "r75": 22.269
+        }
+      },
+      "text": {
+        "parsebench": {
+          "pages": 508,
+          "documents": 506,
+          "source": "9a03f93865ce25fd35655f61bd348f45cdb7a132d652352576251463c9d29617",
+          "score": 84.44761201204523
+        },
+        "invoice": {
+          "pages": 125,
+          "reference_tokens": 12157,
+          "predicted_tokens": 13343,
+          "hits": 10660,
+          "source": "2704bf7b0d59b9c420c8ef79a06387aeedcb6071567e2917f7ea9bce070da07e",
+          "score": 87.68610676976228
+        },
+        "omni": {
+          "pages": 200,
+          "source": "fe35987bce5be05e095ec57537d2abc6c816f33e4e27e5d00e854e47eadef1c6",
+          "score": 23.664153855126084
+        }
+      }
+    },
+    "tess": {
+      "label": "Tesseract 5",
+      "scores": {
+        "private": 81.58600090118966,
+        "cord": 34.8471986417657,
+        "gnhk": 9.204804307310003,
+        "funsd": 47.15745951533249,
+        "parsebench": 80.00185137116644,
+        "invoice": 68.95615694661512,
+        "omni": 35.59699754988192
+      },
+      "mean7": 51.050067033323046,
+      "mean6": 45.960744722011945,
+      "model_bytes": 4113088,
+      "word_localization": {
+        "private": {
+          "pages": 406,
+          "gold": 215271,
+          "predicted": 208530,
+          "exact": 175631,
+          "localized": 193236,
+          "exact50": 140413,
+          "exact75": 25148,
+          "bag": 178761,
+          "source": "business-documents-v1",
+          "score": 81.58600090118966,
+          "precision": 84.223,
+          "f1": 82.884,
+          "r50": 65.226,
+          "r75": 11.682
+        },
+        "cord": {
+          "pages": 100,
+          "gold": 2356,
+          "predicted": 1781,
+          "exact": 821,
+          "localized": 1126,
+          "exact50": 734,
+          "exact75": 279,
+          "bag": 835,
+          "source": "d42cbcc893e321ee1178558b89a02e1aeeebbc85f93005a12f98b2f7d61fec06",
+          "score": 34.8471986417657,
+          "precision": 46.098,
+          "f1": 39.691,
+          "r50": 31.154,
+          "r75": 11.842
+        },
+        "gnhk": {
+          "pages": 172,
+          "gold": 9658,
+          "predicted": 6285,
+          "exact": 889,
+          "localized": 4368,
+          "exact50": 815,
+          "exact75": 618,
+          "bag": 998,
+          "source": "f003164431a780ff465013922db2483ec727024a16e19be91a85f2a383d78c65",
+          "score": 9.204804307310003,
+          "precision": 14.145,
+          "f1": 11.152,
+          "r50": 8.439,
+          "r75": 6.399
+        },
+        "funsd": {
+          "pages": 50,
+          "gold": 8707,
+          "predicted": 7065,
+          "exact": 4106,
+          "localized": 6388,
+          "exact50": 2963,
+          "exact75": 543,
+          "bag": 4203,
+          "source": "95db2d6754764e3448e53ffe8d9189725fc64fa8caefde53f422d6dee9fc534b",
+          "score": 47.15745951533249,
+          "precision": 58.117,
+          "f1": 52.067,
+          "r50": 34.03,
+          "r75": 6.236
+        }
+      },
+      "text": {
+        "parsebench": {
+          "pages": 508,
+          "documents": 506,
+          "source": "9a03f93865ce25fd35655f61bd348f45cdb7a132d652352576251463c9d29617",
+          "score": 80.00185137116644
+        },
+        "invoice": {
+          "pages": 125,
+          "reference_tokens": 12157,
+          "predicted_tokens": 10893,
+          "hits": 8383,
+          "source": "2704bf7b0d59b9c420c8ef79a06387aeedcb6071567e2917f7ea9bce070da07e",
+          "score": 68.95615694661512
+        },
+        "omni": {
+          "pages": 200,
+          "source": "fe35987bce5be05e095ec57537d2abc6c816f33e4e27e5d00e854e47eadef1c6",
+          "score": 35.59699754988192
+        }
+      }
+    }
+  },
+  "pulse": {
+    "label": "Caspian OCR Mini",
+    "scores": {
+      "private": 85.31897004241166,
+      "cord": 90.44991511035654,
+      "gnhk": 41.571753986332574,
+      "funsd": 69.610658091191,
+      "parsebench": 89.03639937798579,
+      "invoice": 88.76367524882784,
+      "omni": 56.01229922122711
+    },
+    "mean7": 74.3948101540475,
+    "mean6": 72.57411683932014,
+    "model_bytes": 40729819,
+    "word_localization": {
+      "private": {
+        "pages": 406,
+        "gold": 215271,
+        "predicted": 211664,
+        "exact": 183667,
+        "localized": 201048,
+        "exact50": 179497,
+        "exact75": 98649,
+        "bag": 185772,
+        "source": "business-documents-v1",
+        "score": 85.31897004241166,
+        "precision": 86.773,
+        "f1": 86.04,
+        "r50": 83.382,
+        "r75": 45.825
+      },
+      "cord": {
+        "pages": 100,
+        "gold": 2356,
+        "predicted": 2504,
+        "exact": 2131,
+        "localized": 2325,
+        "exact50": 2107,
+        "exact75": 1775,
+        "bag": 2135,
+        "source": "d42cbcc893e321ee1178558b89a02e1aeeebbc85f93005a12f98b2f7d61fec06",
+        "score": 90.44991511035654,
+        "precision": 85.104,
+        "f1": 87.695,
+        "r50": 89.431,
+        "r75": 75.34
+      },
+      "gnhk": {
+        "pages": 172,
+        "gold": 9658,
+        "predicted": 9279,
+        "exact": 4015,
+        "localized": 8317,
+        "exact50": 3448,
+        "exact75": 1947,
+        "bag": 4184,
+        "source": "f003164431a780ff465013922db2483ec727024a16e19be91a85f2a383d78c65",
+        "score": 41.571753986332574,
+        "precision": 43.27,
+        "f1": 42.404,
+        "r50": 35.701,
+        "r75": 20.159
+      },
+      "funsd": {
+        "pages": 50,
+        "gold": 8707,
+        "predicted": 9136,
+        "exact": 6061,
+        "localized": 7944,
+        "exact50": 5845,
+        "exact75": 2584,
+        "bag": 6120,
+        "source": "95db2d6754764e3448e53ffe8d9189725fc64fa8caefde53f422d6dee9fc534b",
+        "score": 69.610658091191,
+        "precision": 66.342,
+        "f1": 67.937,
+        "r50": 67.13,
+        "r75": 29.677
+      }
+    },
+    "text": {
+      "parsebench": {
+        "pages": 508,
+        "documents": 506,
+        "source": "9a03f93865ce25fd35655f61bd348f45cdb7a132d652352576251463c9d29617",
+        "score": 89.03639937798579
+      },
+      "invoice": {
+        "pages": 125,
+        "reference_tokens": 12157,
+        "predicted_tokens": 13299,
+        "hits": 10791,
+        "source": "2704bf7b0d59b9c420c8ef79a06387aeedcb6071567e2917f7ea9bce070da07e",
+        "score": 88.76367524882784
+      },
+      "omni": {
+        "pages": 200,
+        "source": "fe35987bce5be05e095ec57537d2abc6c816f33e4e27e5d00e854e47eadef1c6",
+        "score": 56.01229922122711
+      }
+    }
+  },
+  "model_id": "caspian-ocr-mini"
+}

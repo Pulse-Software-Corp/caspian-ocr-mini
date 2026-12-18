@@ -1,0 +1,196 @@
+PULSE OPEN-WEIGHTS MODEL LICENSE v1.2
+Caspian OCR Mini
+Copyright (c) 2026 Pulse Software Corp. All rights reserved.
+
+This agreement is between Pulse Software Corp. ("Pulse") and the person or
+entity exercising the rights below ("you"). By exercising those rights, you
+agree to these terms. If you act for an organization, you represent that you
+have authority to accept these terms for it.
+
+1. Scope and definitions
+
+The "Model" consists of Caspian OCR Mini neural network weights, ONNX graphs,
+vocabularies and calibration files distributed under this agreement. The
+Python SDK, command-line interface and accompanying software code have
+separate terms in LICENSE-CODE (Apache License, Version 2.0). This agreement
+does not restrict rights granted under that license. It grants no rights to
+the training data or to materials supplied by others.
+
+"Output" means text, coordinates, confidence values or other results that
+the Model or a Derivative produces in response to input.
+
+A "Derivative" is a modified, adapted, converted, fine-tuned, pruned or
+quantized version of the Model, or a model trained to reproduce the Model's
+behavior through transfer of its parameters, activations or Output. Using
+ordinary Output in a document workflow does not by itself make the resulting
+document or application a Derivative.
+
+An "Affiliate" controls, is controlled by or is under common control with
+an entity. Control means the power to direct management or policies through
+ownership, contract or other means. Your "Group" consists of the organization
+on whose behalf you act and its Affiliates. If you act as an independent
+business, your Group includes that business and its Affiliates.
+
+A "Competing Offering" is a product or service made available to third parties
+that competes with a Pulse product or service for optical character recognition,
+document parsing, layout analysis or extraction of text, tables, charts or
+fields from documents. It includes software, downloadable models, hosted
+services, APIs and managed services, whether paid or free. Ordinary internal
+processing of an organization's own documents is not by itself such an offering.
+
+A "Competitor" is a person or entity that provides a Competing Offering, or
+an Affiliate of such an entity. The restrictions in Section 3 also apply to
+any person acting for or on behalf of a Competitor.
+
+2. Permissions
+
+Subject to all conditions of this agreement, Pulse grants you a worldwide,
+non-exclusive, royalty-free, non-transferable license to download, reproduce,
+run and modify the Model, create Derivatives, and distribute the Model and
+Derivatives under Section 4, solely for the following purposes.
+
+(a) Personal use, education and noncommercial research. This paragraph does
+    not cover business operations, customer workflows or the development of a
+    Competing Offering. Section 3(a) governs use by or for a Competitor.
+    Section 2(d) governs evaluation and benchmarking.
+
+(b) Internal business use or other commercial use, including incorporation
+    into a noncompeting product, only while your Group satisfies BOTH tests.
+
+    (i)  Gross revenue during the preceding 12 months is below USD 1,000,000.
+    (ii) Total outside funding raised to date is below USD 1,000,000.
+
+    Apply both tests to the Group as a whole, counting each amount once.
+    Funding includes outside equity, debt and convertible financing. Reaching
+    or exceeding either threshold ends permission under this paragraph.
+    A separate written license from Pulse is required before beginning or
+    continuing any use outside this grant.
+
+(c) As between you and Pulse, you retain any rights you have in your inputs
+    and Output. Pulse claims no ownership of your Output. This paragraph
+    does not authorize uses prohibited by Section 3. You are responsible for
+    your inputs, your use of Output and applicable third-party rights.
+
+(d) Evaluation and publication. Anyone, including a Competitor, its Affiliates
+    and anyone acting on its behalf, may download, run, evaluate and benchmark
+    the Model and Derivatives and publish the results. No notice to Pulse,
+    separate permission, fee to Pulse or prior review is required. This
+    permission applies regardless of revenue or funding.
+
+    You may compare existing systems, including your own, run internal tests,
+    commission or perform paid benchmarks and evaluate the Model for a
+    purchasing decision. You may copy, install, configure and make technical
+    adjustments to the Model or a Derivative as reasonably necessary to run,
+    audit or reproduce the tests. You may keep the copies and records needed
+    for these purposes. Each evaluator must accept this agreement.
+
+    You may share methods, test code, scores, rankings, error analyses and
+    representative examples of Output, whether favorable or unfavorable to
+    Pulse. When reporting results, identify the version tested and any
+    material modifications. You must hold the rights needed to use and
+    disclose the data and examples.
+
+    This permission covers measurement, comparison, reporting and purchasing
+    decisions. It does not authorize production use, processing documents for
+    business operations, integrating the Model into a product, providing an
+    OCR service, redistributing the Model or Derivatives, or training or
+    improving another model. Other permissions under this agreement remain
+    subject to Section 3.
+
+3. Restrictions
+
+The following conditions apply whether you act directly or through another
+party. Any exception requires a separate written license from Pulse.
+
+(a) Competitor use. Competitors and those acting for them may evaluate,
+    benchmark and publish results under Section 2(d) on the same terms as
+    everyone else. If you are a Competitor or act for one, you must obtain a
+    separate written license from Pulse before any other use of the Model or a
+    Derivative. This includes internal operations, commercial deployment,
+    integration, hosting, resale, training and redistribution, regardless of
+    revenue or funding.
+
+    To request permission, contact security@runpulse.com with your
+    organization and intended use. Sending a request does not grant
+    permission. You may not knowingly supply a Competitor with the Model, a
+    Derivative or access to either for a use that Pulse has not authorized.
+
+(b) Competing offerings. Anyone may compare the Model with a Competing
+    Offering under Section 2(d). Otherwise, you may not use the Model, a
+    Derivative or their Output to develop, improve, operate or supply a
+    Competing Offering, or integrate the Model or a Derivative into one. This
+    restriction applies whether or not you are already a Competitor. Measuring
+    and reporting performance is permitted. Using the Model, a Derivative or
+    their Output to design, select or validate changes to a Competing Offering
+    requires separate written permission.
+
+(c) Distillation and competitive training. You may not use the Model, a
+    Derivative, their parameters or activations, or any Output, directly or
+    indirectly, to train or distill another model to reproduce their OCR,
+    document parsing, layout analysis or extraction capabilities. This applies
+    even if that model is never released or is used only internally or for
+    research.
+
+    You also may not use those materials to develop or improve a competing
+    OCR, document parsing, layout analysis or extraction system. This includes
+    using them to train, fine-tune or select checkpoints, grade a candidate
+    system, generate or filter training labels or synthetic data, create
+    reference answers or build development test sets for that purpose. Using
+    an intermediary or transforming those materials does not avoid these
+    restrictions.
+
+    For clarity, this paragraph does not prohibit direct modification,
+    conversion, quantization, pruning or fine-tuning of the Model itself for a
+    use otherwise permitted under Section 2, ordinary processing of Output in
+    a permitted document workflow, or independent development without use of
+    the restricted materials. Ranking existing systems under Section 2(d) and
+    citing published aggregate scores remain permitted.
+
+(d) Commercial scale. Except for evaluation and publication under Section
+    2(d), you may not use the Model or any Derivative for business or
+    commercial purposes if either amount in Section 2(b) is USD 1,000,000 or
+    more.
+
+You must not use the Model or Derivatives unlawfully, to facilitate fraud
+or document forgery, or to harm others. Do not remove or obscure copyright,
+license or attribution notices.
+
+4. Redistribution and attribution
+
+Distribute the Model and any Derivatives only under this agreement. Provide
+each recipient a copy of this agreement and NOTICE. Preserve the restrictions
+and clearly identify any changes you made. Each recipient must independently
+qualify for the rights it exercises. You may not grant rights on Pulse's behalf.
+
+Any redistribution of the Model or a Derivative, and any product incorporating
+either, must include this agreement, NOTICE and the following attribution in
+the accompanying documentation or product notices.
+
+Built with Caspian OCR Mini by Pulse Software Corp. (https://runpulse.com).
+
+Publication of evaluation methods, aggregate scores or examples under Section
+2(d) does not by itself constitute redistribution of the Model or a Derivative
+or incorporation into a product. The reporting requirements in Section 2(d)
+apply in place of the product attribution above for those publications.
+
+No trademark rights are granted except as necessary for truthful attribution.
+Do not imply endorsement by Pulse.
+
+5. Termination and liability
+
+Your rights under this agreement terminate automatically if you breach its
+terms. Upon termination, cease all use and distribution of the Model and
+Derivatives. Sections 3, 4 and 5 continue to apply to the extent necessary
+to give effect to their terms. The separate software license remains in force
+according to its own terms.
+
+TO THE EXTENT PERMITTED BY LAW, PULSE PROVIDES THE MODEL AS IS, WITHOUT
+WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THE EXTENT
+PERMITTED BY LAW, PULSE WILL NOT BE LIABLE FOR DAMAGES OR OTHER LIABILITY
+ARISING FROM THIS AGREEMENT OR USE OF THE MODEL OR DERIVATIVES, WHETHER
+IN CONTRACT, TORT OR OTHERWISE.
+
+Commercial licenses and permissions
+security@runpulse.com
+https://runpulse.com

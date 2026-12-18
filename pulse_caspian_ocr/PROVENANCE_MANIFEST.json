@@ -1,0 +1,129 @@
+{
+  "name": "Caspian OCR Mini",
+  "model_id": "caspian-ocr-mini",
+  "version": "1.0.0",
+  "package": "pulse-caspian-ocr",
+  "weights_license": "Pulse-Open-Weights-Model-License-1.2",
+  "code_license": "Apache-2.0",
+  "manifest_sha256": "d44340def1f64bf58966b7cf5848cf9d7b979c2afc4a17177bbb89ea829e16d9",
+  "artifacts": {
+    "onnx/det_fp32.onnx": {
+      "component": "text detection",
+      "origin": "Pulse training",
+      "bytes": 2670928,
+      "sha256": "8c35587c1546069ffb0693eb4ef086518b48a9714f169e7a4a7bfe61d8d3ad28"
+    },
+    "onnx/det_int8.onnx": {
+      "component": "text detection",
+      "origin": "Pulse training",
+      "bytes": 856155,
+      "sha256": "e309523c21d15641fbea43578657ac4f539b6fb7397c07fa94751dd297524c7b"
+    },
+    "onnx/ori.onnx": {
+      "component": "page orientation",
+      "origin": "Pulse training",
+      "bytes": 901410,
+      "sha256": "13cfc464ed9b6913d2f86d78b11e4152b672d125149f185930d56f3f5f87c7c5"
+    },
+    "onnx/router.onnx": {
+      "component": "line routing",
+      "origin": "Pulse training",
+      "bytes": 238976,
+      "sha256": "4450592e8e5c83ef35bc43281973a50106d58e774309ac1bb6bd283d2689ec25"
+    },
+    "onnx/conf_logistic.json": {
+      "component": "word confidence",
+      "origin": "Pulse logistic fit",
+      "bytes": 108,
+      "sha256": "ed3d71ae006a5f5d228e2aa9f88f11180aa76d9f16d0b926e7e7dc9f7300b799"
+    },
+    "onnx/rec_latin_int8.onnx": {
+      "component": "line recognition (Latin)",
+      "origin": "Pulse training",
+      "bytes": 8575424,
+      "sha256": "37226a47246dafb4e05cd45aafbe8f223735fd33b26bc93fcba996aafe936ccc"
+    },
+    "onnx/rec_latin_fp32.onnx": {
+      "component": "line recognition (Latin)",
+      "origin": "Pulse training",
+      "bytes": 16294085,
+      "sha256": "697145ec25bafc6c9161693d1c1b6bccdd23a321c7f69a942099d010728c7331"
+    },
+    "onnx/vocab_latin.json": {
+      "component": "character vocabulary (Latin)",
+      "origin": "Pulse vocabulary",
+      "bytes": 3440,
+      "sha256": "ef6856010bc24e02560004963f1c02fbf76572382348638631fa55a2b1b3e588"
+    },
+    "onnx/rec_hw_int8.onnx": {
+      "component": "line recognition (handwriting)",
+      "origin": "Pulse training",
+      "bytes": 8444278,
+      "sha256": "5a88194db9868ec74115a0bfb5829134dcdfa38ff77921ed56c68f4379f9488f"
+    },
+    "onnx/rec_hw_fp32.onnx": {
+      "component": "line recognition (handwriting)",
+      "origin": "Pulse training",
+      "bytes": 15773565,
+      "sha256": "b16961d7c875cea5d3be031c28b5924969fa860bc9e982cd8b261b2df8f82b4e"
+    },
+    "onnx/vocab_hw.json": {
+      "component": "character vocabulary (handwriting)",
+      "origin": "Pulse vocabulary",
+      "bytes": 1320,
+      "sha256": "d65ecce37ce1ddcfeda4ea833c9c6f772711f061199ad6ceb6e04378e310d4f3"
+    },
+    "onnx/rec_cjk_int8.onnx": {
+      "component": "line recognition (CJK)",
+      "origin": "Pulse training",
+      "bytes": 10880920,
+      "sha256": "565baa80b15e220cf11b7fea780c44b99a507c7faae4672def1c25a8b84abfdd"
+    },
+    "onnx/rec_cjk_fp32.onnx": {
+      "component": "line recognition (CJK)",
+      "origin": "Pulse training",
+      "bytes": 25444769,
+      "sha256": "2144b3c6328f826c46dfe5c474004642e6a3de1678d38a8cb0ca4847aa48cee1"
+    },
+    "onnx/vocab_cjk.json": {
+      "component": "character vocabulary (CJK)",
+      "origin": "Pulse vocabulary",
+      "bytes": 45359,
+      "sha256": "e16edd732ec27187190e39f6373e1f1f60962084999c47b622a680f13f3ac86c"
+    },
+    "onnx/rec_world_int8.onnx": {
+      "component": "line recognition (multilingual)",
+      "origin": "Pulse training",
+      "bytes": 8957215,
+      "sha256": "9e983ad022692ffac4827273a8f36a67eefffdfa943c814cc0fc740ef4edd2ec"
+    },
+    "onnx/rec_world_fp32.onnx": {
+      "component": "line recognition (multilingual)",
+      "origin": "Pulse training",
+      "bytes": 17809447,
+      "sha256": "b5186361fe85b6c542e4f75d33879e1401203500ae1f547655e224848ab10e62"
+    },
+    "onnx/vocab_world.json": {
+      "component": "character vocabulary (multilingual)",
+      "origin": "Pulse vocabulary",
+      "bytes": 10441,
+      "sha256": "449cd78945cbcf7a3431859eb620631ea185c0cc738e2356115c6ff77cb6c77b"
+    }
+  },
+  "training": {
+    "recognition": "Pulse trained the Latin, handwriting, CJK and multilingual recognizers. The CJK and multilingual recognizers were initialized from scratch and trained on rendered text.",
+    "routing": "Pulse trained the router from random initialization.",
+    "confidence": "Logistic calibration on 11,354 labeled words. Fit diagnostics are in-sample."
+  },
+  "data_check": {
+    "method": "SHA-256 comparison of encoded files in nine audited input archives against evaluation image hashes.",
+    "crop_records": 62746,
+    "unique_crop_hashes": 61944,
+    "page_records": 300,
+    "evaluation_records": 1561,
+    "unique_evaluation_hashes": 1557,
+    "exact_matches": 0,
+    "limits": "Includes synthetic blank crops. This check covers the audited inputs only. It cannot rule out transformed images, related documents or shared writers."
+  },
+  "notice": "NOTICE"
+}

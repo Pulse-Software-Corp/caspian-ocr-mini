@@ -1,0 +1,513 @@
+[
+  {
+    "filename": "det_fp32.onnx",
+    "bytes": 2670928,
+    "opset": 17,
+    "initializer_elements": 663779,
+    "inputs": [
+      [
+        "*",
+        1,
+        "*",
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        3,
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Conv": 51,
+      "Relu": 45,
+      "Add": 18,
+      "Shape": 12,
+      "Constant": 36,
+      "Gather": 8,
+      "Unsqueeze": 8,
+      "Concat": 9,
+      "Slice": 6,
+      "Cast": 4,
+      "Resize": 4,
+      "Sigmoid": 1,
+      "Softplus": 1
+    }
+  },
+  {
+    "filename": "det_int8.onnx",
+    "bytes": 856155,
+    "opset": 17,
+    "initializer_elements": 663983,
+    "inputs": [
+      [
+        "*",
+        1,
+        "*",
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        3,
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "DequantizeLinear": 99,
+      "Conv": 51,
+      "Relu": 45,
+      "QuantizeLinear": 52,
+      "Add": 18,
+      "Shape": 8,
+      "Gather": 8,
+      "Unsqueeze": 8,
+      "Concat": 9,
+      "Slice": 6,
+      "Resize": 4,
+      "Softplus": 1,
+      "Sigmoid": 1
+    }
+  },
+  {
+    "filename": "ori.onnx",
+    "bytes": 901410,
+    "opset": 17,
+    "initializer_elements": 224164,
+    "inputs": [
+      [
+        "*",
+        1,
+        512,
+        512
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        4
+      ]
+    ],
+    "operators": {
+      "Conv": 21,
+      "Relu": 21,
+      "Add": 5,
+      "ReduceMean": 1,
+      "Gemm": 1
+    }
+  },
+  {
+    "filename": "router.onnx",
+    "bytes": 238976,
+    "opset": 17,
+    "initializer_elements": 58948,
+    "inputs": [
+      [
+        "*",
+        1,
+        32,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        4
+      ]
+    ],
+    "operators": {
+      "Conv": 13,
+      "Relu": 13,
+      "Add": 3,
+      "ReduceMean": 1,
+      "ReduceMax": 1,
+      "Concat": 1,
+      "Gemm": 1,
+      "Softmax": 1
+    }
+  },
+  {
+    "filename": "rec_latin_int8.onnx",
+    "bytes": 8575424,
+    "opset": 17,
+    "initializer_elements": 4070496,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "LayerNormalization": 5,
+      "Gather": 12,
+      "DynamicQuantizeLinear": 9,
+      "Unsqueeze": 10,
+      "Mul": 20,
+      "MatMulInteger": 9,
+      "Concat": 4,
+      "Cast": 9,
+      "Reshape": 4,
+      "MatMul": 4,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  },
+  {
+    "filename": "rec_latin_fp32.onnx",
+    "bytes": 16294085,
+    "opset": 17,
+    "initializer_elements": 4070478,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "Gather": 12,
+      "LayerNormalization": 5,
+      "MatMul": 13,
+      "Unsqueeze": 10,
+      "Concat": 4,
+      "Reshape": 4,
+      "Mul": 2,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  },
+  {
+    "filename": "rec_hw_int8.onnx",
+    "bytes": 8444278,
+    "opset": 17,
+    "initializer_elements": 3940366,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "LayerNormalization": 5,
+      "Gather": 12,
+      "DynamicQuantizeLinear": 9,
+      "Unsqueeze": 10,
+      "Mul": 20,
+      "MatMulInteger": 9,
+      "Concat": 4,
+      "Cast": 9,
+      "Reshape": 4,
+      "MatMul": 4,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  },
+  {
+    "filename": "rec_hw_fp32.onnx",
+    "bytes": 15773565,
+    "opset": 17,
+    "initializer_elements": 3940348,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "Gather": 12,
+      "LayerNormalization": 5,
+      "MatMul": 13,
+      "Unsqueeze": 10,
+      "Concat": 4,
+      "Reshape": 4,
+      "Mul": 2,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  },
+  {
+    "filename": "rec_cjk_int8.onnx",
+    "bytes": 10880920,
+    "opset": 17,
+    "initializer_elements": 6358166,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "LayerNormalization": 5,
+      "Gather": 12,
+      "DynamicQuantizeLinear": 9,
+      "Unsqueeze": 10,
+      "Mul": 20,
+      "MatMulInteger": 9,
+      "Concat": 4,
+      "Cast": 9,
+      "Reshape": 4,
+      "MatMul": 4,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  },
+  {
+    "filename": "rec_cjk_fp32.onnx",
+    "bytes": 25444769,
+    "opset": 17,
+    "initializer_elements": 6358148,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "Gather": 12,
+      "LayerNormalization": 5,
+      "MatMul": 13,
+      "Unsqueeze": 10,
+      "Concat": 4,
+      "Reshape": 4,
+      "Mul": 2,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  },
+  {
+    "filename": "rec_world_int8.onnx",
+    "bytes": 8957215,
+    "opset": 17,
+    "initializer_elements": 4449336,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "LayerNormalization": 5,
+      "Gather": 12,
+      "DynamicQuantizeLinear": 9,
+      "Unsqueeze": 10,
+      "Mul": 20,
+      "MatMulInteger": 9,
+      "Concat": 4,
+      "Cast": 9,
+      "Reshape": 4,
+      "MatMul": 4,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  },
+  {
+    "filename": "rec_world_fp32.onnx",
+    "bytes": 17809447,
+    "opset": 17,
+    "initializer_elements": 4449318,
+    "inputs": [
+      [
+        "*",
+        1,
+        48,
+        "*"
+      ]
+    ],
+    "outputs": [
+      [
+        "*",
+        "*"
+      ],
+      [
+        "*",
+        "*"
+      ]
+    ],
+    "operators": {
+      "Constant": 28,
+      "Conv": 28,
+      "Relu": 30,
+      "Add": 19,
+      "Squeeze": 1,
+      "Transpose": 7,
+      "Shape": 6,
+      "Gather": 12,
+      "LayerNormalization": 5,
+      "MatMul": 13,
+      "Unsqueeze": 10,
+      "Concat": 4,
+      "Reshape": 4,
+      "Mul": 2,
+      "Softmax": 2,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "ReduceLogSumExp": 1,
+      "Sub": 1,
+      "Exp": 1
+    }
+  }
+]

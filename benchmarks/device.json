@@ -1,0 +1,20 @@
+{
+  "device": "L4",
+  "precision": "FP32",
+  "suites": {
+    "cord": {
+      "pages": 100,
+      "gold": 2356,
+      "predicted": 2507,
+      "exact": 2129,
+      "score": 90.365
+    },
+    "gnhk": {
+      "pages": 172,
+      "gold": 9658,
+      "predicted": 9257,
+      "exact": 4008,
+      "score": 41.499
+    }
+  }
+}

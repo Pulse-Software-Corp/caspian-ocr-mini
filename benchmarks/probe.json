@@ -1,0 +1,135 @@
+{
+  "counts": {
+    "Amount": {
+      "both": 105,
+      "lost": 21,
+      "gained": 1,
+      "neither": 1,
+      "clean": 126,
+      "perturbed": 106,
+      "n": 128,
+      "empty": 1
+    },
+    "Date": {
+      "both": 115,
+      "lost": 13,
+      "gained": 0,
+      "neither": 0,
+      "clean": 128,
+      "perturbed": 115,
+      "n": 128,
+      "empty": 1
+    },
+    "Code": {
+      "both": 102,
+      "lost": 22,
+      "gained": 0,
+      "neither": 4,
+      "clean": 124,
+      "perturbed": 102,
+      "n": 128,
+      "empty": 0
+    },
+    "Time": {
+      "both": 90,
+      "lost": 33,
+      "gained": 1,
+      "neither": 4,
+      "clean": 123,
+      "perturbed": 91,
+      "n": 128,
+      "empty": 0
+    },
+    "All": {
+      "both": 412,
+      "lost": 89,
+      "gained": 2,
+      "neither": 9,
+      "clean": 501,
+      "perturbed": 414,
+      "n": 512,
+      "empty": 2
+    }
+  },
+  "loss_pp": 16.9921875,
+  "percentiles": [
+    14.0625,
+    20.1171875
+  ],
+  "samples": [
+    {
+      "sheet": 1,
+      "row": 2,
+      "kind": "Amount",
+      "target": "5730.01",
+      "clean": "5730.01",
+      "perturbed": "5730.01",
+      "stem": "amount-retained"
+    },
+    {
+      "sheet": 4,
+      "row": 7,
+      "kind": "Amount",
+      "target": "3786.85",
+      "clean": "3786.85",
+      "perturbed": "378685",
+      "stem": "amount-error"
+    },
+    {
+      "sheet": 1,
+      "row": 4,
+      "kind": "Date",
+      "target": "2026-06-21",
+      "clean": "2026-06-21",
+      "perturbed": "2026-06-21",
+      "stem": "date-retained"
+    },
+    {
+      "sheet": 2,
+      "row": 3,
+      "kind": "Date",
+      "target": "2027-12-04",
+      "clean": "2027-12-04",
+      "perturbed": "2O27-12-04",
+      "stem": "date-error"
+    },
+    {
+      "sheet": 1,
+      "row": 5,
+      "kind": "Code",
+      "target": "NN-7546",
+      "clean": "NN-7546",
+      "perturbed": "NN-7546",
+      "stem": "code-retained"
+    },
+    {
+      "sheet": 2,
+      "row": 8,
+      "kind": "Code",
+      "target": "WB-1824",
+      "clean": "WB-1824",
+      "perturbed": "WG-1824",
+      "stem": "code-error"
+    },
+    {
+      "sheet": 1,
+      "row": 1,
+      "kind": "Time",
+      "target": "08:52",
+      "clean": "08:52",
+      "perturbed": "08:52",
+      "stem": "time-retained"
+    },
+    {
+      "sheet": 1,
+      "row": 8,
+      "kind": "Time",
+      "target": "06:25",
+      "clean": "06:25",
+      "perturbed": "DA.25",
+      "stem": "time-error"
+    }
+  ],
+  "seed": 27,
+  "bootstrap": 10000
+}

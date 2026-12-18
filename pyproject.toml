@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulse-caspian-ocr"
+version = "1.0.3"
+description = "Word-level OCR with ONNX Runtime, word polygons and optional PDF text extraction"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSE-CODE", "NOTICE", "THIRD_PARTY_LICENSES/APACHE-2.0.txt", "THIRD_PARTY_LICENSES/THIRD_PARTY_NOTICES.txt"]
+authors = [{ name = "Pulse Labs", email = "security@runpulse.com" }]
+requires-python = ">=3.10"
+keywords = ["ocr", "document-ocr", "word-bounding-boxes", "onnx", "cpu", "edge-ai", "multilingual"]
+classifiers = [
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "numpy>=1.24,<3",
+    "opencv-python-headless>=4.8",
+    "onnxruntime>=1.18,<2",
+    "pillow>=10.0",
+    "huggingface-hub>=0.23",
+]
+
+[project.optional-dependencies]
+pdf = ["pypdfium2>=4.30"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+pulse-caspian-ocr = "pulse_caspian_ocr.cli:main"
+
+[project.urls]
+Homepage = "https://runpulse.com"
+Documentation = "https://github.com/Pulse-Software-Corp/caspian-ocr-mini/blob/main/README.md"
+"Model license" = "https://huggingface.co/pulse-ai/Caspian-OCR-Mini/blob/main/LICENSE"
+Repository = "https://github.com/Pulse-Software-Corp/caspian-ocr-mini"
+Model = "https://huggingface.co/pulse-ai/Caspian-OCR-Mini/tree/main"
+
+[tool.setuptools.packages.find]
+include = ["pulse_caspian_ocr*"]
+
+[tool.setuptools.package-data]
+pulse_caspian_ocr = ["MANIFEST.json", "PROVENANCE_MANIFEST.json"]

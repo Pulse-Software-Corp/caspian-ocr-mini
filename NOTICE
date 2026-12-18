@@ -1,0 +1,38 @@
+Caspian OCR Mini
+Copyright 2026 Pulse Software Corp. https://runpulse.com
+
+The Python SDK and command-line tools are licensed under Apache-2.0.
+See LICENSE-CODE. Runtime dependencies are installed separately. See
+THIRD_PARTY_LICENSES/THIRD_PARTY_NOTICES.txt.
+
+Model weights, ONNX graphs, vocabularies and calibration files are distributed
+under the Pulse Open-Weights Model License v1.2. See LICENSE, including
+section 4 for the complete attribution requirement.
+
+Built with Caspian OCR Mini by Pulse Software Corp. (https://runpulse.com).
+
+Dataset acknowledgments
+The following resources are acknowledged for their role in model development
+or assessment. They are not included in this package. The model license
+does not grant rights in the underlying data.
+
+IBM Research, DocLayNet, CDLA-Permissive-1.0
+https://github.com/DS4SD/DocLayNet
+NAVER CLOVA, CORD, CC BY 4.0
+https://github.com/clovaai/cord
+Goodnotes, GNHK, CC BY 4.0
+https://github.com/GoodNotes/GNHK-dataset
+POPP census and Belfort handwriting research collections
+https://doi.org/10.5281/zenodo.6581158
+https://doi.org/10.5281/zenodo.8041668
+US National Archives and Records Administration
+https://www.archives.gov/
+HPLT multilingual text collections
+https://data.hplt-project.org/two/
+SCOWL and English Speller Database contributors
+https://github.com/en-wl/wordlist
+
+Document images were transformed into training examples including crops and
+resized, augmented or rendered inputs. Third-party source terms apply.
+https://creativecommons.org/licenses/by/4.0/
+https://cdla.io/permissive-1-0/

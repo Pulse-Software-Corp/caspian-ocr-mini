@@ -1,0 +1,8 @@
+include MANIFEST.json PROVENANCE_MANIFEST.json MODEL_CARD.md BENCHMARKS.md SECURITY.md CHANGELOG.md CONTRIBUTING.md
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include benchmarks *.py *.json *.md
+
+include tools/release.py
+recursive-include benchmarks *.csv
+include research/pulse-labs.png research/pulse-labs-dark.svg research/accuracy.png

@@ -1,0 +1,19 @@
+language,code,group,target_lines,conditional_group_probability
+English,eng_Latn,English,14000,0.1
+French,fra_Latn,Western Europe,4000,0.16
+German,deu_Latn,Western Europe,4000,0.16
+Spanish,spa_Latn,Western Europe,3000,0.16
+Italian,ita_Latn,Western Europe,2500,0.16
+Portuguese,por_Latn,Western Europe,2500,0.16
+Dutch,nld_Latn,Western Europe,2500,0.16
+Czech,ces_Latn,Central and Eastern Europe,5000,0.22
+Polish,pol_Latn,Central and Eastern Europe,5000,0.22
+Hungarian,hun_Latn,Central and Eastern Europe,3000,0.22
+Romanian,ron_Latn,Central and Eastern Europe,3000,0.22
+Norwegian Bokmål,nob_Latn,Nordic,5000,0.16
+Swedish,swe_Latn,Nordic,3000,0.16
+Danish,dan_Latn,Nordic,3000,0.16
+Turkish,tur_Latn,Turkish,4000,0.1
+Vietnamese,vie_Latn,Vietnamese,4000,0.1
+Russian,rus_Cyrl,Russian,6000,0.1
+Greek,ell_Grek,Greek,3000,0.06
